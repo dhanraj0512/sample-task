@@ -1,0 +1,7 @@
+role,department,base_salary,overtime_hours
+Junior,IT,52000,5
+Intern,HR,120000,10
+Senior,Sales,85000,150
+Manager,Finance,110000,2
+Director,IT,155000,0
+Intern,IT,30000,500
